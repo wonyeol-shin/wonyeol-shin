@@ -10,45 +10,27 @@ my current job is Solution Engineer
 
 ---
 
-### 🛠️ Tech Stack & Skills
-
-<img alt="Static Badge" src="https://img.shields.io/badge/:badgeContent">
-
-
-
-
-<!-- 깔끔한 배지 -->
-<a href="https://github.com/haileeLog" target="_blank"><img src="https://img.shields.io/badge/github-000000?style=for-the-badge&logo-bitdefender&logoColor=FFFFFF"/></a>
-
-<!-- 설명이 있는 배지 -->
-<a href="https://github.com/haileeLog" target="_blank"><img src="https://img.shields.io/badge/PROFILE-github%20blog%20-ff69b4/></a>
-
-
-- **Cloud**: AWS (EC2, S3, VPC, IAM, Terraform, Route53) 
-- **OS & Infra**: Linux (CentOS, Ubuntu, RHEL), Windows Server, Shell Scripting, Ansible
-- **Networking**: OSI 7계층 설명가능, Routing, VLAN, WireShark, tcpdump
-- **ComputerScience**: cpu, memory, HDD 등 구조 및 역할, cpu 스케줄링, 
-- **DevOps & Tools**: GitHub Actions, ArgoCD, Docker, Kubernetes, CI/CD - 최근 학습을 하였고 혼자서 복습 중
-- **Database**: MySQL 운영, 백업/복구, 마이그레이션, SQLD 보유
-- **Monitoring**: Zabbix, systemd, syslog, ElasticSearch 로그 분석
-- **Language**: Bash, Python (Django), Java (Spring Boot - 학습 중)
-
 ### 🛠️ Tech Stack
 
 ####  Backend
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openkoreantext&logoColor=white)
+
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=coffeescript&logoColor=#2F2625)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+- 스프링기반 백앤드 프로젝트 진행 경험
 
 #### 🗄️ Database
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+- Mysql 실무 운영 및 백업 및 마이그레이션 경험
 
 #### ☁️ Cloud & Infrastructure
 ![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![Amazon Route 53](https://img.shields.io/badge/Amazon%20Route%2053-8C4FFF?style=for-the-badge&logo=amazonroute53&logoColor=white)
+
+- Route53, ALB,ASG, Ec2 / CloudFront,S3 등 구축 경험
 
 #### 🐳 DevOps & IaC
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -57,13 +39,28 @@ my current job is Solution Engineer
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+- Terraform을 활용한 AWS 환경 구축 경험
+- 스프링 프로젝트 Docker 서버 운영 경험
+- Ansible을 통한 솔루션 자동 구축 설계 경험
+
 #### 📊 Monitoring & Logging
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+
+- ElasticSearch 실무 운영 경험
+- 그라파나, 프로메테우스로 스프링 서버 모니터링(예정)
 
 #### 💻 OS & Shell
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![GNU Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+- 쉘 스크립트, crontab, tcpdump 등 리눅스 실무 운영 경험
+
+#### studying..
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+- 파이썬을 통한 복권 명당 찾기 구축 경험
 
 ---
 
